@@ -1,4 +1,5 @@
 # Dropfly
+<img width="1499" height="699" alt="image" src="https://github.com/user-attachments/assets/8d73d659-c6c7-4dd0-a3eb-86a226920284" />
 
 Dropfly publishes AI-generated web pages in one click: upload HTML or a ZIP, get a public HTTPS URL, and add login and JSON data through the built-in Dropfly Data API without a server.
 
